@@ -1,0 +1,42 @@
+*{
+  padding:0;
+  margin:0;
+  box-sizing:border-box;
+}
+
+body{
+  background-color: red;
+}
+
+.section{
+  height:50vh;
+}
+
+.sidebarOpen{
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  cursor: pointer;
+  z-index: 3; 
+}
+
+.sidebar{
+  height: 100vh;
+  width: 300px;
+  background: #000;
+  position: fixed;
+  top: 0;
+  left: -350px; 
+  z-index: 2;
+  transition: all 0.4s ease-in-out;
+}
+
+.sidebar.active{
+  left: 0;
+}
+ li{
+	color:white;
+}
+sidebarOpen{
+	color:white;
+}
